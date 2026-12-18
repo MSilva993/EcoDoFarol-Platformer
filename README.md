@@ -26,6 +26,7 @@ Prévias das três cenas renderizadas na Unity.
 - **Setas para cima/baixo** para usar a escada.
 - **Enter** inicia a aventura na tela de apresentação.
 - **R** reinicia a fase após perder todas as vidas.
+- **Esc** encerra o jogo no Windows. **F11** alterna entre tela cheia e janela.
 
 Colete 3 cristais para abrir o portal. Com o quarto cristal, o baú pode conceder uma vida extra. Pise nos inimigos para derrotá-los. O contato lateral causa dano. Cada fase tem 30 segundos.
 
