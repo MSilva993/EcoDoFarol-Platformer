@@ -2,6 +2,22 @@
 
 Jogo de plataforma 2D desenvolvido na Unity com C#. Explore a Praia, a Mata e a Torre para reativar o Farol.
 
+## Cenas do jogo
+
+Prévias das três cenas renderizadas na Unity.
+
+### Fase 01 — Praia
+
+![Cenário da Fase 01 — Praia](Capturas/Fase01_Praia.png)
+
+### Fase 02 — Mata
+
+![Cenário da Fase 02 — Mata](Capturas/Fase02_Mata.png)
+
+### Fase 03 — Torre
+
+![Cenário da Fase 03 — Torre](Capturas/Fase03_Torre.png)
+
 ## Como jogar
 
 - **A/D** ou **setas esquerda/direita** para andar.
@@ -28,9 +44,30 @@ Cada cristal vale 100 pontos e cada inimigo derrotado vale 200. A pontuação ac
 
 - `Assets/Scenes` contém as três fases.
 - `Assets/Scripts` contém as mecânicas em C#.
-- `Assets/Animations` e `Assets/Resources/AnimacoesFarol` contêm os clipes e controladores.
+- `Assets/Resources/AnimacoesFarol` contém os clipes e controladores.
 - `Assets/Resources/AudioFarol` contém as músicas e os efeitos.
 - `Assets/Sprites` contém a arte utilizada no jogo.
+
+### Árvore do projeto
+
+```text
+EcoDoFarol/
+├── Assets/
+│   ├── Editor/                 # Ferramentas do editor
+│   ├── Resources/
+│   │   ├── AnimacoesFarol/      # Clipes e controladores
+│   │   ├── AudioFarol/          # Músicas e efeitos
+│   │   └── UI/                 # Fonte e licença
+│   ├── Scenes/                 # Praia, Mata e Torre
+│   ├── Scripts/                # Mecânicas em C#
+│   ├── Settings/               # Configurações visuais da Unity
+│   ├── Sprites/                # Arte dos cenários e personagens
+│   └── TextMesh Pro/           # Recursos de texto
+├── Capturas/                   # Prévias das três cenas
+├── Packages/                   # Dependências da Unity
+├── ProjectSettings/            # Configurações do projeto
+└── README.md                   # Documentação
+```
 
 ## Créditos
 
