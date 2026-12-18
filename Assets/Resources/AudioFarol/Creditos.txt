@@ -1,0 +1,4 @@
+Eco do Farol
+Trilhas e efeitos energia/vitória: composição e síntese originais para este projeto.
+Efeitos jump, gem, hurt, magic e bump: Kenney, New Platformer Pack 1.1, CC0.
+https://kenney.nl/assets/new-platformer-pack

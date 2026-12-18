@@ -1,0 +1,31 @@
+PIXEL PLATFORMER STARTER KIT 32x32 (FREE) - LICENSE
+Stonebit Studio (itch.io) - https://stonebit-studio.itch.io
+
+Copyright (c) 2026 Stonebit Studio
+
+This pack is free. You may use it in personal AND commercial projects
+(games, prototypes, game jams, tutorials, streams, videos, trailers, etc.)
+without paying anything and without royalties.
+
+You MAY:
+  - Use the sprites, tiles and backgrounds in published games (free or paid), on any platform
+  - Edit, recolor, crop, re-animate and remix them for your project
+  - Use them in any engine or editor (Godot, Unity, GameMaker, Tiled, LDtk, Phaser, Aseprite, ...)
+  - Show them in screenshots, videos and tutorials about your game
+
+You may NOT:
+  - Resell, redistribute, or re-upload the raw assets, edited versions of them,
+    or a repackaged pack as an asset pack, tileset, stock library, template,
+    or any other competing product (free or paid)
+  - Claim authorship of the original pack
+
+ATTRIBUTION
+Credit is optional (appreciated, never required).
+If you want to credit: "Pixel Platformer Starter Kit by Stonebit Studio".
+
+NO WARRANTY
+Provided as-is, without warranty of any kind. No liability for damages arising
+from use.
+
+Note: the pixel art is generated programmatically with AI-assisted code (not hand-drawn), then checked and curated for indie game use.
+Original designs, not copied from existing games.

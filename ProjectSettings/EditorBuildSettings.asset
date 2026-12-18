@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Fase01_Praia.unity
+    guid: 309fb6b3972f64446a7844d38902210e
+  - enabled: 1
+    path: Assets/Scenes/Fase02_Mata.unity
+    guid: 8c29bc44dfd05cb4b91dbd5afe0f2af2
+  - enabled: 1
+    path: Assets/Scenes/Fase03_Torre.unity
+    guid: 07da71ec0eebe8440957bcb3dca57120
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
